@@ -24,7 +24,8 @@ curl -X POST https://api.abangateway.ir/api/v1/invoices \
   -H "Authorization: Bearer $ABAN_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"amount_rial": 5990000, "order_id": "ORD-1043",
-       "callback_url": "https://shop.example/hook"}'
+       "callback_url": "https://shop.example/hook",
+       "return_url": "https://shop.example/order/1043"}'
 ```
 
 ```json
